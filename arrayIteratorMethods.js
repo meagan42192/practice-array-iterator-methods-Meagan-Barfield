@@ -13,13 +13,13 @@
 // formatted in the console.
 let favoriteCities = ["Chicago", "Maui", "New York", "Glen Arbor", "Dublin"];
 favoriteCities.forEach((city) => {
-    console.log(city);
+    console.log(city.toUpperCase());
 }); // Expected output = 
-// Chicago
-//Maui
-//New York
-//Glen Arbor
-//Dublin
+// CHICAGO
+// MAUI
+// NEW YORK
+// GLEN ARBOR
+// DUBLIN
 
 // Task 2: Transforming with map()
 // 1. Create an array called numbers with the numbers 1-5.
